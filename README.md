@@ -24,48 +24,47 @@ python3 -m http.server 8000
 Then open <http://localhost:8000> in your browser. Press `Ctrl + C` in the terminal to stop.
 (You can also just double-click `index.html`, but a local server behaves more like the real site.)
 
-## Connect the quote form (Formspree)
+## Quote form (Formspree)
 
-1. Go to <https://formspree.io> and sign up (the free plan allows 50 submissions/month).
-2. Click **+ New Form**, name it "Quote requests", and set the email to `Lumenc.co@gmail.com`.
-3. Formspree shows an endpoint like `https://formspree.io/f/xyzabcde`. The part after `/f/` is your **form ID**.
-4. In `index.html`, search for `FORM_ID_HERE` and replace it with your ID.
-5. Publish the site, submit a test request, and confirm the email Formspree sends you (first time only).
+The form is connected to Formspree form **`mkjbwrql`** (in `index.html`, `action="https://formspree.io/f/mkjbwrql"`).
+Submissions are emailed to whichever address is set on that form in the Formspree dashboard.
 
-Until step 4 is done, the form shows a "not connected yet" message with the phone number instead of sending.
+After publishing, send one test request from the live site to confirm the email arrives (check spam the first time).
+The free Formspree plan allows 50 submissions per month.
 
 ## Images
 
-There are **no real project photos yet**. These placeholders are free-license photos from [Unsplash](https://unsplash.com/license).
-They set the mood only and are **not** presented as Lume C. Co's work (the footer says so too).
-
-| Where | Current image (in `index.html`) | Swap with |
+| Where | File | Source |
 |---|---|---|
-| Hero (top of page) | `https://images.unsplash.com/photo-1600607687939-ce8a6c25118c` | `assets/hero.jpg` |
-| Why Us section | `https://images.unsplash.com/photo-1484154218962-a197022b5858` | `assets/why-us.jpg` |
-| Quote section background | `https://images.unsplash.com/photo-1600585154340-be6161a56a0c` | `assets/quote-bg.jpg` |
+| Our Work section | `assets/projects/bathroom-remodel.jpg` | **Real Lume C. Co project** |
+| Hero (top of page) | `https://images.unsplash.com/photo-1615529182904-14819c35db37` | Unsplash stock (free license) |
+| Why Us section | `https://images.unsplash.com/photo-1484154218962-a197022b5858` | Unsplash stock (free license) |
 
-To swap one, save your photo into `assets/`, then in `index.html` search for `IMAGE:` and change that `<img>`'s `src` (and `alt` text) to e.g. `assets/hero.jpg`.
-Tip: resize photos to about 1800px wide and compress them (e.g. with <https://squoosh.app>) so the site stays fast.
+Stock photos only set the mood and are **not** presented as Lume C. Co's work (the footer says so too).
+To swap one, save the new photo into `assets/`, then in `index.html` search for `IMAGE:` and change that `<img>`'s `src` and `alt` text.
+Tip: resize photos to about 1800px wide (hero) or 1000–1400px (others) and compress them (e.g. with <https://squoosh.app>) so the site stays fast.
 
-### Turning on the Projects / Gallery section
-It's already built but commented out in `index.html` (search for `PROJECTS / GALLERY`). Follow the 4 steps in the comment there.
-Only use photos of the company's own completed jobs.
+### Adding more projects
+The **Our Work** section shows one real project. A full **Projects / Gallery** grid is also built but commented out in `index.html`
+(search for `PROJECTS / GALLERY`). Follow the steps in that comment once there are several real project photos.
 
 ## Logo & brand
 
-- `assets/logo.svg`: full wordmark (LC monogram + "Lume C. Co").
-- `assets/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: browser tab and phone home-screen icons.
+- `assets/logo.svg`: the logo from the business card (house outline with chimney + "Lume C. Co"), redrawn as a sharp SVG.
+  The header and footer use the same artwork inline in `index.html`.
+- `assets/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: browser tab and phone home-screen icons (the house outline).
 - `assets/og-image.png`: the preview picture shown when the link is shared on social media or in texts.
 
-Colors: cream `#F3EBE0`, charcoal `#6E6E6E`, mauve `#A07AA6`. For small text and buttons, slightly deeper shades
-(`#3F3C3B` text, `#7B5782` mauve) are used so the text is easy to read (WCAG AA contrast).
-Fonts: Cormorant Garamond (headings) and Inter (body) from Google Fonts.
+Colors (top of `styles.css`): beige `#F3EBE0` / `#E9DCC9`, white `#FFFDF9`, brand brown `#7B5534`,
+light brown `#B08A62` for decorative lines, dark espresso `#3B2B20` for the footer.
+Fonts: Cinzel (logo), Cormorant Garamond (headings), Inter (body), all from Google Fonts.
+Tagline from the business card: "With us, you'll work stress free" (shown next to the quote form).
 
 ## Editing common things
 
 - **Service descriptions:** in `index.html`, find the `SERVICES` section and change the `<p>` under each service.
-- **Phone / email:** search `index.html` for `317-371-3902`, `317-457-2639` or `Lumenc.co@gmail.com`. Update both the visible text and the `href="tel:…"` / `href="mailto:…"` parts.
+- **Phone / email:** search `index.html` for `317-371-3902`, `317-457-2639` or `Lumenc.co@gmail.com` (hero, quote section and footer). Update both the visible text and the `href="tel:…"` / `href="mailto:…"` parts.
+- **"About the brothers" text:** in the `WHY US` section. It's a draft, so adjust it to how they'd describe themselves.
 - **Colors:** change the variables at the top of `styles.css`.
 
 ## Publishing on GitHub Pages (when ready)

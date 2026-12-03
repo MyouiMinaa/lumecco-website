@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ---------- 4. Fade-in on scroll ---------- */
-  const revealEls = document.querySelectorAll(".section-head, .service-card, .badge, .step, .trust-media, .contact-card, .form-card");
+  const revealEls = document.querySelectorAll(".section-head, .service-card, .badge, .step, .trust-media, .work-media, .form-card");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   if ("IntersectionObserver" in window && !reduceMotion) {
