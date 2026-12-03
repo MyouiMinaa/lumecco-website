@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="Lume C. Co">
+  <!-- Lume C. Co wordmark. Colors: cream #F3EBE0, charcoal #6E6E6E, mauve #A07AA6 -->
+  <circle cx="48" cy="48" r="44" fill="none" stroke="#A07AA6" stroke-width="1.6"/>
+  <text x="48" y="63" text-anchor="middle" font-family="'Cormorant Garamond', Baskerville, Georgia, serif" font-size="42" font-weight="500" fill="#6E6E6E" letter-spacing="-1">LC</text>
+  <text x="112" y="58" font-family="'Cormorant Garamond', Baskerville, Georgia, serif" font-size="40" font-weight="600" fill="#3F3C3B" letter-spacing="1">Lume <tspan fill="#7B5782" font-style="italic" font-weight="500">C. Co</tspan></text>
+  <text x="114" y="80" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E6E" letter-spacing="3.2">CUSTOM REMODELS · INDIANAPOLIS</text>
+</svg>
