@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ---------- 4. Fade-in on scroll ---------- */
-  const revealEls = document.querySelectorAll(".section-head, .service-card, .badge, .step, .trust-media, .work-media, .form-card");
+  const revealEls = document.querySelectorAll(".section-head, .service-card, .badge, .step, .work-media, .form-card");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   if ("IntersectionObserver" in window && !reduceMotion) {
@@ -125,8 +125,32 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.target.closest(".field.has-error") && e.target.value.trim()) setError(e.target, "");
   });
 
+  const SUBMIT_LABEL = "Request My Free Quote";
+  const RESET_LABEL = "Submit Another Request";
+  let submitted = false;
+
+  // After a successful send: keep what they typed, but gray it out and lock it
+  const lockForm = () => {
+    submitted = true;
+    form.classList.add("is-submitted");
+    form.querySelectorAll("input, select, textarea").forEach((el) => (el.disabled = true));
+    submitBtn.textContent = RESET_LABEL;
+  };
+
+  // "Submit Another Request": clear everything and start fresh
+  const unlockForm = () => {
+    submitted = false;
+    form.reset();
+    form.classList.remove("is-submitted");
+    form.querySelectorAll("input, select, textarea").forEach((el) => (el.disabled = false));
+    success.hidden = true;
+    submitBtn.textContent = SUBMIT_LABEL;
+    form.elements.name.focus();
+  };
+
   form.addEventListener("submit", async (e) => {
     e.preventDefault(); // stay on this page
+    if (submitted) return unlockForm();
     status.textContent = "";
     status.classList.remove("is-error");
     if (!validate()) return;
@@ -149,15 +173,15 @@ document.addEventListener("DOMContentLoaded", () => {
       });
       if (!res.ok) throw new Error("Request failed: " + res.status);
 
-      form.hidden = true;
+      submitBtn.disabled = false;
+      lockForm();
       success.hidden = false;
       success.focus(); // move screen readers to the thank-you message
     } catch (err) {
       status.textContent = "Sorry, something went wrong. Please try again, or call us at 317-371-3902.";
       status.classList.add("is-error");
-    } finally {
       submitBtn.disabled = false;
-      submitBtn.textContent = "Request My Free Quote";
+      submitBtn.textContent = SUBMIT_LABEL;
     }
   });
 

@@ -37,8 +37,7 @@ The free Formspree plan allows 50 submissions per month.
 | Where | File | Source |
 |---|---|---|
 | Our Work section | `assets/projects/bathroom-remodel.jpg` | **Real Lume C. Co project** |
-| Hero (top of page) | `https://images.unsplash.com/photo-1615529182904-14819c35db37` | Unsplash stock (free license) |
-| Why Us section | `https://images.unsplash.com/photo-1484154218962-a197022b5858` | Unsplash stock (free license) |
+| Hero (top of page) | `https://images.unsplash.com/photo-1484154218962-a197022b5858` | Unsplash stock (free license) |
 
 Stock photos only set the mood and are **not** presented as Lume C. Co's work (the footer says so too).
 To swap one, save the new photo into `assets/`, then in `index.html` search for `IMAGE:` and change that `<img>`'s `src` and `alt` text.
@@ -63,7 +62,7 @@ Tagline from the business card: "With us, you'll work stress free" (shown next t
 ## Editing common things
 
 - **Service descriptions:** in `index.html`, find the `SERVICES` section and change the `<p>` under each service.
-- **Phone / email:** search `index.html` for `317-371-3902`, `317-457-2639` or `Lumenc.co@gmail.com` (hero, quote section and footer). Update both the visible text and the `href="tel:…"` / `href="mailto:…"` parts.
+- **Phone / email:** search `index.html` for `317-371-3902`, `317-457-2639` or `Lumenc.co@gmail.com` (quote section, thank-you message and footer). Update both the visible text and the `href="tel:…"` / `href="mailto:…"` parts.
 - **"About the brothers" text:** in the `WHY US` section. It's a draft, so adjust it to how they'd describe themselves.
 - **Colors:** change the variables at the top of `styles.css`.
 

@@ -198,7 +198,7 @@ p  { margin: 0 0 1em; }
       linear-gradient(180deg, rgba(42,30,20,.1) 60%, rgba(42,30,20,.35) 100%);
   }
 }
-.hero-content { padding-top: 7rem; padding-bottom: 3.5rem; }
+.hero-content { padding-top: 7rem; padding-bottom: 4.5rem; }
 .hero h1 { color: var(--white); max-width: 15ch; font-weight: 500; text-shadow: 0 2px 24px rgba(0,0,0,.25); }
 .hero-sub { font-size: 1.1rem; max-width: 36rem; color: rgba(255,255,255,.92); }
 .hero .eyebrow { color: #EAD7BD; }
@@ -252,12 +252,9 @@ p  { margin: 0 0 1em; }
 .service-card-cta p { color: var(--ink-soft); }
 
 /* ---------- 8. Trust ---------- */
-.trust { display: grid; gap: 2.5rem; align-items: center; }
-.trust-media img {
-  width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
-  border-radius: var(--radius);
-}
-.badges { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: .85rem; grid-template-columns: 1fr 1fr; }
+.trust { max-width: 46rem; text-align: center; }
+.trust .lead { margin-left: auto; margin-right: auto; }
+.badges { list-style: none; margin: 2.25rem auto 0; padding: 0; display: grid; gap: .85rem; grid-template-columns: 1fr 1fr; max-width: 40rem; text-align: left; }
 .badge {
   display: flex; flex-direction: column; gap: .6rem;
   background: var(--paper);
@@ -351,19 +348,27 @@ input:focus, select:focus, textarea:focus {
 .choice:has(input:checked) { border-color: var(--brown); background: var(--brown-tint); }
 .choice input { accent-color: var(--brown); margin: 0; width: 1rem; height: 1rem; }
 
+/* After a successful submit: everything grayed out and locked until "Submit Another Request" */
+.quote-form.is-submitted .field { opacity: .5; }
+.quote-form.is-submitted input, .quote-form.is-submitted select, .quote-form.is-submitted textarea,
+.quote-form.is-submitted .choice { background: #F1ECE5; cursor: not-allowed; }
+
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .form-status { margin: 0; font-size: .92rem; min-height: 1.2em; }
 .form-status.is-error { color: #B3261E; }
 
-.form-success { text-align: center; padding: 2rem 1rem; }
+.form-success {
+  text-align: center; padding: 1.5rem 1.25rem; margin-bottom: 1.5rem;
+  background: var(--brown-tint); border-radius: var(--radius-small);
+}
 .form-success:focus { outline: none; }
-.success-icon { width: 56px; height: 56px; margin: 0 auto 1rem; fill: none; stroke: var(--brown); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.success-icon { width: 44px; height: 44px; margin: 0 auto .6rem; fill: none; stroke: var(--brown); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .form-success p { color: var(--ink-soft); margin: 0; }
 
 /* ---------- 12. Our work ---------- */
 .work { display: grid; gap: 2.5rem; align-items: center; }
 .work-media { margin: 0; position: relative; }
-.work-media img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+.work-media img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 60%; border-radius: var(--radius); box-shadow: var(--shadow); }
 .work-media figcaption {
   position: absolute; left: 1rem; bottom: 1rem;
   background: rgba(255,253,249,.94); color: var(--ink);
@@ -452,18 +457,16 @@ input:focus, select:focus, textarea:focus {
   .site-nav .btn { margin: 0; width: auto; }
 
   .hero { align-items: center; }
-  .hero-content { padding-top: 5rem; padding-bottom: 5rem; }
+  .hero-content { padding-top: 5rem; padding-bottom: 6rem; }
 
   .service-grid { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
-  .trust { grid-template-columns: 1fr 1.05fr; gap: 4.5rem; }
-  .trust-media img { aspect-ratio: 4 / 5; }
+  .badge { flex-direction: row; align-items: center; gap: 1rem; padding: 1.25rem 1.4rem; }
   .steps { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
   .steps .step:not(:last-child)::after {
     content: ""; position: absolute; top: 2.75rem; right: -1.5rem; width: 1.5rem; height: 1px; background: var(--caramel);
   }
   .quote-inner { grid-template-columns: .85fr 1.15fr; gap: 4rem; align-items: center; }
-  .work { grid-template-columns: .9fr 1.1fr; gap: 4.5rem; }
-  .work-media img { aspect-ratio: 4 / 5; }
+  .work { grid-template-columns: .85fr 1.15fr; gap: 4.5rem; }
   .footer-inner { grid-template-columns: 1fr auto; align-items: end; }
   .site-footer { padding-bottom: 3rem; }
 

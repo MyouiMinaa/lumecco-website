@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1800&q=70">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1800&q=70">
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
@@ -118,8 +118,8 @@
       <nav id="site-nav" class="site-nav" aria-label="Main">
         <ul>
           <li><a href="#services">Services</a></li>
-          <li><a href="#why-us">Why Us</a></li>
           <li><a href="#our-work">Our Work</a></li>
+          <li><a href="#why-us">Why Us</a></li>
           <li><a href="#process">How It Works</a></li>
           <li><a href="#quote" class="btn btn-small">Free Quote</a></li>
         </ul>
@@ -135,21 +135,17 @@
     <section class="hero" aria-labelledby="hero-title">
       <!-- IMAGE: hero photo (placeholder from Unsplash, see README) -->
       <img class="hero-img"
-           src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1800&q=70"
-           alt="Warm, neutral living room with woven pendant lights"
+           src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1800&q=70"
+           alt="Bright, simple modern kitchen with natural light"
            fetchpriority="high">
       <div class="hero-overlay" aria-hidden="true"></div>
 
       <div class="container hero-content">
         <p class="eyebrow">Indianapolis Area Home Remodeling</p>
         <h1 id="hero-title">Transforming spaces with custom remodels that meet your needs.</h1>
-        <p class="hero-sub">From a fresh coat of paint to full remediation: insured, bonded and focused on doing the job right the first time.</p>
+        <p class="hero-sub">From a fresh coat of paint to full remediation, quality work done right the first time.</p>
         <div class="hero-actions">
           <a href="#quote" class="btn">Get a Free Quote</a>
-          <a href="tel:+13173713902" class="btn btn-ghost">
-            <svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg>
-            317-371-3902
-          </a>
         </div>
       </div>
     </section>
@@ -244,48 +240,9 @@
     </section>
 
     <!-- ============================================================
-         TRUST / WHY US
-         ============================================================ -->
-    <section id="why-us" class="section section-alt" aria-labelledby="trust-title">
-      <div class="container trust">
-        <div class="trust-media">
-          <!-- IMAGE: trust section photo (placeholder from Unsplash, see README) -->
-          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1000&q=70"
-               alt="Clean, modern kitchen with warm natural light"
-               loading="lazy" width="1000" height="1250">
-        </div>
-        <div class="trust-copy">
-          <p class="eyebrow">Why Lume C. Co</p>
-          <h2 id="trust-title">Local, brother-owned, and proud of our work</h2>
-          <p class="lead">Lume C. Co is owned and run by two brothers right here in Indiana. We treat every home like it belongs to our own family, and we don't call a job finished until we'd be proud to show it off.</p>
-          <p>Insured and bonded professionals committed to delivering reliable, high-quality work. Your satisfaction and peace of mind are our top priority.</p>
-
-          <ul class="badges">
-            <li class="badge">
-              <svg class="badge-icon" aria-hidden="true"><use href="#icon-shield"/></svg>
-              <div><strong>Insured &amp; Bonded</strong><span>You're protected on every job</span></div>
-            </li>
-            <li class="badge">
-              <svg class="badge-icon" aria-hidden="true"><use href="#icon-pin"/></svg>
-              <div><strong>Indiana Local</strong><span>Proudly serving the Indianapolis area</span></div>
-            </li>
-            <li class="badge">
-              <svg class="badge-icon" aria-hidden="true"><use href="#icon-quality"/></svg>
-              <div><strong>Quality Craftsmanship</strong><span>Done right, down to the details</span></div>
-            </li>
-            <li class="badge">
-              <svg class="badge-icon" aria-hidden="true"><use href="#icon-family"/></svg>
-              <div><strong>Brother-Owned</strong><span>Two brothers, one standard of care</span></div>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
          OUR WORK: a real Lume C. Co project
          ============================================================ -->
-    <section id="our-work" class="section" aria-labelledby="work-title">
+    <section id="our-work" class="section section-alt" aria-labelledby="work-title">
       <div class="container work">
         <figure class="work-media">
           <!-- IMAGE: real project photo, assets/projects/bathroom-remodel.jpg -->
@@ -306,6 +263,28 @@
           </ul>
           <a href="#quote" class="btn">Start Your Project</a>
         </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY US
+         ============================================================ -->
+    <section id="why-us" class="section" aria-labelledby="trust-title">
+      <div class="container trust">
+        <p class="eyebrow">Why Lume C. Co</p>
+        <h2 id="trust-title">Local, brother-owned, and proud of our work</h2>
+        <p class="lead">Lume C. Co is owned and run by two brothers right here in Indiana. We treat every home like it belongs to our own family, and we don't call a job finished until we'd be proud to show it off.</p>
+
+        <ul class="badges">
+          <li class="badge">
+            <svg class="badge-icon" aria-hidden="true"><use href="#icon-shield"/></svg>
+            <div><strong>Insured &amp; Bonded</strong><span>You're protected on every job</span></div>
+          </li>
+          <li class="badge">
+            <svg class="badge-icon" aria-hidden="true"><use href="#icon-quality"/></svg>
+            <div><strong>Quality Craftsmanship</strong><span>Done right, down to the details</span></div>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -387,6 +366,13 @@
 
         <div class="form-card">
           <!-- Formspree form ID: mkjbwrql (the part after /f/). Submissions go to the email set in Formspree. -->
+          <!-- Shown by script.js after a successful submit -->
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <svg class="success-icon" aria-hidden="true"><use href="#icon-remediate"/></svg>
+            <h3>Thank you! We got your request.</h3>
+            <p>We'll reach out soon to set up your free estimate. Need us sooner? Call <a href="tel:+13173713902">317-371-3902</a>.</p>
+          </div>
+
           <form id="quote-form" class="quote-form" action="https://formspree.io/f/mkjbwrql" method="POST" novalidate>
             <div class="field">
               <label for="name">Full name</label>
@@ -447,12 +433,6 @@
             <p class="form-status" role="status" aria-live="polite"></p>
           </form>
 
-          <!-- Shown by script.js after a successful submit -->
-          <div class="form-success" id="form-success" hidden tabindex="-1">
-            <svg class="success-icon" aria-hidden="true"><use href="#icon-remediate"/></svg>
-            <h3>Thank you! We got your request.</h3>
-            <p>We'll reach out soon to set up your free estimate. Need us sooner? Call <a href="tel:+13173713902">317-371-3902</a>.</p>
-          </div>
         </div>
       </div>
     </section>
@@ -473,7 +453,7 @@
           </g>
           <text class="brand-name" x="66" y="268" textLength="540" lengthAdjust="spacing">Lume C. Co</text>
         </svg>
-        <p>Brother-owned custom remodels across the Indianapolis area. Insured &amp; bonded.</p>
+        <p>Brother-owned custom remodels across the Indianapolis area.</p>
       </div>
       <ul class="footer-contact">
         <li><a href="tel:+13173713902">317-371-3902</a></li>
