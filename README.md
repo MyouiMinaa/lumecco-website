@@ -66,8 +66,12 @@ Tagline from the business card: "With us, you'll work stress free" (shown next t
 - **"About the brothers" text:** in the `WHY US` section. It's a draft, so adjust it to how they'd describe themselves.
 - **Colors:** change the variables at the top of `styles.css`.
 
-## Publishing on GitHub Pages (when ready)
+## Hosting & domain (live)
 
-1. Create a repository on GitHub and push this folder to it.
-2. In the repo, open **Settings → Pages**, set **Source: Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. To use `lumecco.com`: in the same Pages settings, enter the custom domain, then update the domain's DNS records as GitHub describes. Do this when you're ready to retire the Canva page.
+- The site is hosted by **GitHub Pages** from the `main` branch of this repository and served at **https://lumecco.com** (HTTPS enforced).
+  `www.lumecco.com` and `myouiminaa.github.io/lumecco-website` both redirect there. The `CNAME` file holds the domain, so don't delete it.
+- Any change pushed to `main` (or committed on github.com) goes live within a minute or two.
+- The domain is registered through **Canva** (Settings → Web domains → lumecco.com → Advanced settings). Its DNS records point to GitHub:
+  four `A` records for `@` (185.199.108.153, .109, .110, .111), a `CNAME` for `www` → `myouiminaa.github.io`,
+  and a `TXT` record `_github-pages-challenge-myouiminaa` that proves to GitHub you own the domain. Leave these in place.
+- The domain expires **April 1, 2027** and auto-renew is **off** in Canva. Renew it before then or the site goes offline.
